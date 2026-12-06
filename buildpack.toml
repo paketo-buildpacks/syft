@@ -19,82 +19,6 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:9c077a7d43029b3b13e98a8db720661e700c4d58db6352153a06395ae4a2a704"
-    cpe = "cpe:2.3:a:anchore:syft:1.57.0:*:*:*:*:*:*:*"
-    id = "syft"
-    name = "Syft"
-    os = "linux"
-    purl = "pkg:generic/anchore-syft@1.57.0?arch=amd64&checksum=9c077a7d43029b3b13e98a8db720661e700c4d58db6352153a06395ae4a2a704&download_url=https://github.com/anchore/syft/releases/download/v1.57.0/syft_1.57.0_linux_amd64.tar.gz"
-    sha256 = "9c077a7d43029b3b13e98a8db720661e700c4d58db6352153a06395ae4a2a704"
-    source = "https://github.com/anchore/syft/archive/refs/tags/v1.57.0.tar.gz"
-    source-checksum = "sha256:04f03d36dd080677127ca4b00eb3189d4447d5f9a26e7746f3011c66edf7a8a5"
-    stacks = ["*"]
-    uri = "https://github.com/anchore/syft/releases/download/v1.57.0/syft_1.57.0_linux_amd64.tar.gz"
-    version = "1.57.0"
-
-    [[metadata.dependencies.licenses]]
-      type = "Apache-2.0"
-      uri = "https://github.com/anchore/syft/blob/main/LICENSE"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:410cbfa0ae0f63246bc0057843760b1de2833cd23919e025e368fd7681308cdb"
-    cpe = "cpe:2.3:a:anchore:syft:1.57.0:*:*:*:*:*:*:*"
-    id = "syft"
-    name = "Syft"
-    os = "linux"
-    purl = "pkg:generic/anchore-syft@1.57.0?arch=arm64&checksum=410cbfa0ae0f63246bc0057843760b1de2833cd23919e025e368fd7681308cdb&download_url=https://github.com/anchore/syft/releases/download/v1.57.0/syft_1.57.0_linux_arm64.tar.gz"
-    sha256 = "410cbfa0ae0f63246bc0057843760b1de2833cd23919e025e368fd7681308cdb"
-    source = "https://github.com/anchore/syft/archive/refs/tags/v1.57.0.tar.gz"
-    source-checksum = "sha256:04f03d36dd080677127ca4b00eb3189d4447d5f9a26e7746f3011c66edf7a8a5"
-    stacks = ["*"]
-    uri = "https://github.com/anchore/syft/releases/download/v1.57.0/syft_1.57.0_linux_arm64.tar.gz"
-    version = "1.57.0"
-
-    [[metadata.dependencies.licenses]]
-      type = "Apache-2.0"
-      uri = "https://github.com/anchore/syft/blob/main/LICENSE"
-
-  [[metadata.dependencies]]
-    arch = "s390x"
-    checksum = "sha256:8a2063cd150af79bfa3edc09eab5fda1055b7877d7c4b16e01bb3e25f7077a8a"
-    cpe = "cpe:2.3:a:anchore:syft:1.57.0:*:*:*:*:*:*:*"
-    id = "syft"
-    name = "Syft"
-    os = "linux"
-    purl = "pkg:generic/anchore-syft@1.57.0?arch=s390x&checksum=8a2063cd150af79bfa3edc09eab5fda1055b7877d7c4b16e01bb3e25f7077a8a&download_url=https://github.com/anchore/syft/releases/download/v1.57.0/syft_1.57.0_linux_s390x.tar.gz"
-    sha256 = "8a2063cd150af79bfa3edc09eab5fda1055b7877d7c4b16e01bb3e25f7077a8a"
-    source = "https://github.com/anchore/syft/archive/refs/tags/v1.57.0.tar.gz"
-    source-checksum = "sha256:04f03d36dd080677127ca4b00eb3189d4447d5f9a26e7746f3011c66edf7a8a5"
-    stacks = ["*"]
-    uri = "https://github.com/anchore/syft/releases/download/v1.57.0/syft_1.57.0_linux_s390x.tar.gz"
-    version = "1.57.0"
-
-    [[metadata.dependencies.licenses]]
-      type = "Apache-2.0"
-      uri = "https://github.com/anchore/syft/blob/main/LICENSE"
-
-  [[metadata.dependencies]]
-    arch = "ppc64le"
-    checksum = "sha256:4d150f2bcb7eebad01fb1b5efe27fd12b6a2fa3464df8080bd960aea2d9a2ba9"
-    cpe = "cpe:2.3:a:anchore:syft:1.57.0:*:*:*:*:*:*:*"
-    id = "syft"
-    name = "Syft"
-    os = "linux"
-    purl = "pkg:generic/anchore-syft@1.57.0?arch=ppc64le&checksum=4d150f2bcb7eebad01fb1b5efe27fd12b6a2fa3464df8080bd960aea2d9a2ba9&download_url=https://github.com/anchore/syft/releases/download/v1.57.0/syft_1.57.0_linux_ppc64le.tar.gz"
-    sha256 = "4d150f2bcb7eebad01fb1b5efe27fd12b6a2fa3464df8080bd960aea2d9a2ba9"
-    source = "https://github.com/anchore/syft/archive/refs/tags/v1.57.0.tar.gz"
-    source-checksum = "sha256:04f03d36dd080677127ca4b00eb3189d4447d5f9a26e7746f3011c66edf7a8a5"
-    stacks = ["*"]
-    uri = "https://github.com/anchore/syft/releases/download/v1.57.0/syft_1.57.0_linux_ppc64le.tar.gz"
-    version = "1.57.0"
-
-    [[metadata.dependencies.licenses]]
-      type = "Apache-2.0"
-      uri = "https://github.com/anchore/syft/blob/main/LICENSE"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
     checksum = "sha256:bf52519eb57f675d47c07d43213cb6dff6449f3d6d1147ff6701ed91f44eef0c"
     cpe = "cpe:2.3:a:anchore:syft:1.57.1:*:*:*:*:*:*:*"
     id = "syft"
@@ -164,6 +88,82 @@ api = "0.7"
     stacks = ["*"]
     uri = "https://github.com/anchore/syft/releases/download/v1.57.1/syft_1.57.1_linux_ppc64le.tar.gz"
     version = "1.57.1"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://github.com/anchore/syft/blob/main/LICENSE"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b"
+    cpe = "cpe:2.3:a:anchore:syft:1.57.2:*:*:*:*:*:*:*"
+    id = "syft"
+    name = "Syft"
+    os = "linux"
+    purl = "pkg:generic/anchore-syft@1.57.2?arch=amd64&checksum=ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b&download_url=https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_amd64.tar.gz"
+    sha256 = "ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b"
+    source = "https://github.com/anchore/syft/archive/refs/tags/v1.57.2.tar.gz"
+    source-checksum = "sha256:1cf84a0b5481cc9b6bfa158e2cf1f51a69f4b3d2da1bb79be25511891f2dc473"
+    stacks = ["*"]
+    uri = "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_amd64.tar.gz"
+    version = "1.57.2"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://github.com/anchore/syft/blob/main/LICENSE"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:8efe605309c98798e1ee0cffdcf8c05ca26819b4cd44c0b03650f1e963e9bdb6"
+    cpe = "cpe:2.3:a:anchore:syft:1.57.2:*:*:*:*:*:*:*"
+    id = "syft"
+    name = "Syft"
+    os = "linux"
+    purl = "pkg:generic/anchore-syft@1.57.2?arch=arm64&checksum=8efe605309c98798e1ee0cffdcf8c05ca26819b4cd44c0b03650f1e963e9bdb6&download_url=https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_arm64.tar.gz"
+    sha256 = "8efe605309c98798e1ee0cffdcf8c05ca26819b4cd44c0b03650f1e963e9bdb6"
+    source = "https://github.com/anchore/syft/archive/refs/tags/v1.57.2.tar.gz"
+    source-checksum = "sha256:1cf84a0b5481cc9b6bfa158e2cf1f51a69f4b3d2da1bb79be25511891f2dc473"
+    stacks = ["*"]
+    uri = "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_arm64.tar.gz"
+    version = "1.57.2"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://github.com/anchore/syft/blob/main/LICENSE"
+
+  [[metadata.dependencies]]
+    arch = "s390x"
+    checksum = "sha256:87267ac3bcdd7c4545a5715c811cd9a96d76a06a9788b8508a17f5cf1545c280"
+    cpe = "cpe:2.3:a:anchore:syft:1.57.2:*:*:*:*:*:*:*"
+    id = "syft"
+    name = "Syft"
+    os = "linux"
+    purl = "pkg:generic/anchore-syft@1.57.2?arch=s390x&checksum=87267ac3bcdd7c4545a5715c811cd9a96d76a06a9788b8508a17f5cf1545c280&download_url=https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_s390x.tar.gz"
+    sha256 = "87267ac3bcdd7c4545a5715c811cd9a96d76a06a9788b8508a17f5cf1545c280"
+    source = "https://github.com/anchore/syft/archive/refs/tags/v1.57.2.tar.gz"
+    source-checksum = "sha256:1cf84a0b5481cc9b6bfa158e2cf1f51a69f4b3d2da1bb79be25511891f2dc473"
+    stacks = ["*"]
+    uri = "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_s390x.tar.gz"
+    version = "1.57.2"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://github.com/anchore/syft/blob/main/LICENSE"
+
+  [[metadata.dependencies]]
+    arch = "ppc64le"
+    checksum = "sha256:9475031e14788f78006c63660a657671470cae841d1f221ad84d7f69c20366aa"
+    cpe = "cpe:2.3:a:anchore:syft:1.57.2:*:*:*:*:*:*:*"
+    id = "syft"
+    name = "Syft"
+    os = "linux"
+    purl = "pkg:generic/anchore-syft@1.57.2?arch=ppc64le&checksum=9475031e14788f78006c63660a657671470cae841d1f221ad84d7f69c20366aa&download_url=https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_ppc64le.tar.gz"
+    sha256 = "9475031e14788f78006c63660a657671470cae841d1f221ad84d7f69c20366aa"
+    source = "https://github.com/anchore/syft/archive/refs/tags/v1.57.2.tar.gz"
+    source-checksum = "sha256:1cf84a0b5481cc9b6bfa158e2cf1f51a69f4b3d2da1bb79be25511891f2dc473"
+    stacks = ["*"]
+    uri = "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_ppc64le.tar.gz"
+    version = "1.57.2"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
